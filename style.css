@@ -1,0 +1,44 @@
+body {
+  background-color: rgba(255, 68, 0, 0.788);
+  color: black;
+}
+.head {
+  color: darkblue;
+}
+#bglime {
+  background-color: lime;
+}
+.red {
+  color: red;
+}
+#para {
+  color: green;
+}
+p {
+  color: white;
+}
+.black {
+  color: black;
+}
+ul li:first-child mark {
+  background-color: yellow;
+  color: blue;
+}
+
+ul li:last-child mark {
+  background-color: rgba(0, 0, 250, 0.539);
+  color: rgb(0, 0, 255);
+}
+ol li:first-child {
+  color: darkgreen;
+}
+ol li:nth-child(2) {
+  color: blue;
+}
+
+ol li:nth-child(3) {
+  color: red;
+}
+ol {
+  color: black;
+}
